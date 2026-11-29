@@ -1,6 +1,14 @@
 This file summarizes the major and interesting changes for each release. For a
 detailed list of changes, please see the git history.
 
+2026.11.29
+----------
+
+* scripts: generate `nginx.types` configuration to be used by NGINX
+* enhancement:
+  * do not use `.mid` for `audio/sp-midi`
+  * do not use `.ts` for `text/vnd.trolltech.linguist`
+
 2026.11.23
 ----------
 
