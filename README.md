@@ -76,8 +76,8 @@ Set the environment/make variable `EXTRA_MEDIA_TYPES` to its path.
 Example content:
 
 ```csv
-Name,Template,File Extensions,Reference
-LilyPond,text/x-lilypond,ly,https://lilypond.org
+Registered,Last Updated,Name,Template,File Extensions,Intended Usage,Reference
+,,LilyPond,text/x-lilypond,ly,Common,https://lilypond.org
 ```
 
 To add additional file extensions to already existing media types,
