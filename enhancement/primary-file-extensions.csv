@@ -83,6 +83,7 @@ swi,application/vnd.aristanetworks.swi,alternative application/vnd.arastra.swi i
 tbz2,,also used as short form for tar.bz2
 texi,application/texinfo,standards tree takes precedence over personal tree
 Text,,too generic extension for application/vnd.cncf.helm.chart.provenance.v1.prov
+ts,,also used for MPEG Transport Stream or TypeScript
 tsq,application/timestamp-query,first RFC - first served
 tsr,application/timestamp-reply,first RFC - first served
 ttf,font/ttf,typical usage according to RFC8081
