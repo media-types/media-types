@@ -4,6 +4,9 @@ f8c619d6e6d2301854d548724e86ecc6,application/activemessage,2021-08-28,date from 
 52c61256d7451ea7540e438327df145c,application/coap-group+json,2014-10-30,move date to RFC 7390 publish date
 cc7540acdb1fbf552f1f40b699c216d0,application/EmergencyCallData.VEDS+xml,2022-05-23,date from RFC Errata 6500
 41590c2e2bff9cd8291d5a2f48fa30cd,application/fastsoap,2005-10-31,day taken from registration date
+2dbdb371e6ca18163aec5f67322bc005,application/mathml+xml,2022-07-21,date from https://www.w3.org/TR/mathml-media-types/
+64302ab52b7dc401a2cc92fecf650b39,application/mathml-content+xml,2022-07-21,date from https://www.w3.org/TR/mathml-media-types/
+858c6b2a75c4a67eb0a3dcbbeb46c4de,application/mathml-presentation+xml,2022-07-21,date from https://www.w3.org/TR/mathml-media-types/
 ff8691abae4ad6f0df125783e7b7b134,application/nasdata,2006-10-25,RFC 4707 was published in October 2006
 4752ab1578110858cac2426773454229,application/prs.cyn,2021-09-04,date from last-modified.json
 683fd0afe9f8cde6f4fc9e28cb24d960,application/prs.mayfile,2024-08-14,date from last-modified.json

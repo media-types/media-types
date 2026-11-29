@@ -1,6 +1,9 @@
 BLAKE2b Checksum,Media Type,Registered,Note
 f33efd5adcbbae9d7c1b983813ec0979,application/applefile,1993-03-14,Sun Mar 14 22:07 1993
 f33efd5adcbbae9d7c1b983813ec0979,application/mac-binhex40,1993-03-14,Sun Mar 14 22:07 1993
+2dbdb371e6ca18163aec5f67322bc005,application/mathml+xml,2022-07-21,date from https://www.w3.org/TR/mathml-media-types/
+64302ab52b7dc401a2cc92fecf650b39,application/mathml-content+xml,2022-07-21,date from https://www.w3.org/TR/mathml-media-types/
+858c6b2a75c4a67eb0a3dcbbeb46c4de,application/mathml-presentation+xml,2022-07-21,date from https://www.w3.org/TR/mathml-media-types/
 ff8691abae4ad6f0df125783e7b7b134,application/nasdata,2006-10-25,RFC 4707 was published in October 2006
 b5912d48a6ef1df292f297fcaba4b431,application/prs.plucker,2002-02-24,date in YYYY-DD-MM format
 27fe5f8c297c9049826c21a3db3accb7,application/reginfo+xml,2004-03-31,RFC 3680 was published in March 2004
