@@ -42,6 +42,7 @@ key,,also used by PGP
 kom,application/vnd.fints,FinTS is successor of HBCI
 list3820,application/vnd.afpc.modca,alternative application/vnd.ibm.modcap is obsolete
 listafp,application/vnd.afpc.modca,alternative application/vnd.ibm.modcap is obsolete
+mid,,should be used for Standard MIDI Files 1.0 and not Scalable Polyphony MIDI (audio/sp-midi)
 mjs,text/javascript,alternative text/ecmascript is obsolete
 mkv,video/matroska,RFC9559 takes precedence over vendor tree
 mmd,application/vnd.chipnuts.karaoke-mmd,first registered - first served
