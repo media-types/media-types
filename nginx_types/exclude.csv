@@ -7,6 +7,7 @@ application/remote-printing,obsolete
 application/smil,obsoleted in favor of application/smil+xml
 application/vnd.3gpp.mcvideo-affiliation-info+xml,obsoleted in favor of application/vnd.3gpp.mcvideo-info+xml
 application/vnd.arastra.swi,obsoleted in favor of application/vnd.aristanetworks.swi
+application/vnd.edulith.edux+json,obsoleted by request
 application/vnd.frogans.fnc,obsolete
 application/vnd.frogans.ltf,obsolete
 application/vnd.geo+json,obsoleted by RFC7946 in favor of application/geo+json
