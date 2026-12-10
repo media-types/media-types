@@ -33,7 +33,7 @@
     </thead>
     <tbody>
 {%- for row in iana %}
-<tr><td>{{ row.registered }}</td><td>{{ row.last_updated }}</td><td>{{ row.name }}</td><td><a href="{{ row.template }}.txt">{{ row.template }}</a></td><td>{{ row.file_extensions | join(" ") }}</td><td>{{ row.intended_usage }}</td><td>{{ row.reference }}</td></tr>
+<tr><td>{{ row.registered }}</td><td>{{ row.last_updated }}</td><td>{{ row.name }}</td><td><a href="{{ row.template }}.txt">{{ row.template }}</a></td><td>{{ row.file_extensions | join(" ") }}</td><td>{{ row.intended_usage }}</td><td>{{ row.reference | link_references | safe }}</td></tr>
 {%- endfor %}
     </tbody>
   </table>
