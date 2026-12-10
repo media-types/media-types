@@ -59,6 +59,7 @@ org,text/org,standards tree takes precedence over vendor tree
 otf,font/otf,typical usage and RFC8081 takes precedence over vendor tree
 ots,application/vnd.oasis.opendocument.spreadsheet-template,first registered - first served
 pbd,application/vnd.powerbuilder75,use latest PowerBuilder version (non-secure mode)
+pem,,should be used for RFC 7468 and not the more specific pem-certificate-chain
 pfr,application/font-tdpfr,RFC3073 takes precedence over vendor tree
 pic,,too generic extension
 pkd,application/vnd.fints,FinTS is successor of HBCI
