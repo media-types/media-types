@@ -25,6 +25,8 @@ from collections.abc import Callable, Container, Iterable, Iterator, Mapping
 from typing import Literal, Self, TypeVar, cast
 
 ALLOWED_MISSING_TEMPLATES = {"image/x-emf", "image/x-wmf"}
+BASE_URL = "https://www.iana.org/assignments"
+MEDIA_TYPES_URL = f"{BASE_URL}/media-types"
 TOP_LEVEL_TYPES_CSV = "top-level-media-type-names.csv"
 SKIP_TOP_LEVEL_TYPES = ("example",)
 

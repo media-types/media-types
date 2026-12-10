@@ -34,6 +34,8 @@ from typing import Self
 
 from media_types import (
     ALLOWED_MISSING_TEMPLATES,
+    BASE_URL,
+    MEDIA_TYPES_URL,
     TOP_LEVEL_TYPES_CSV,
     get_top_level_media_type_names,
     iter_csv_rows,
@@ -42,10 +44,8 @@ from media_types import (
 ATTEMPTS = 4
 BASE_DELAY = 10.0
 MIN_DELAY = 1.0
-BASE_URL = "https://www.iana.org/assignments"
 CACHE_FILENAME = "last-modified.json"
 DEFAULT_WORKERS = 16
-MEDIA_TYPES_URL = f"{BASE_URL}/media-types"
 EXPECT_MISSING = {f"{MEDIA_TYPES_URL}/{t}" for t in ALLOWED_MISSING_TEMPLATES}
 LOG_FORMAT = "%(asctime)s %(name)s %(levelname)s: %(message)s"
 __script_name__ = os.path.basename(sys.argv[0]) if __name__ == "__main__" else __name__
