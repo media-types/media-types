@@ -7,6 +7,9 @@ f33efd5adcbbae9d7c1b983813ec0979,application/mac-binhex40,1993-03-14,Sun Mar 14 
 ff8691abae4ad6f0df125783e7b7b134,application/nasdata,2006-10-25,RFC 4707 was published in October 2006
 b5912d48a6ef1df292f297fcaba4b431,application/prs.plucker,2002-02-24,date in YYYY-DD-MM format
 27fe5f8c297c9049826c21a3db3accb7,application/reginfo+xml,2004-03-31,RFC 3680 was published in March 2004
+cb3ff3ec745c3a188d6be8c1581f869e,application/vnd.3gpp2.bcmcsinfo+xml,2006-03-07,media type template contained: (File created 07 March 2006)
+7d9c55b7ee14a4587b39dcf25f8bf939,application/vnd.3gpp2.sms,2006-04-11,media type template contained: (File created 11 April 2006)
+f1d360eb2b9d749a68608bef8d93386e,application/vnd.3gpp2.tcap,2007-11-06,media type template contained: (file created 2007-11-06)
 c0315bebd6b78d9025782a93d5c38f4d,application/vnd.acucorp,2002-02-24,date in YYYY-DD-MM format
 7788b750e80802595d2a8c97391e54da,application/vnd.apple.installer+xml,2005-11-30,spelling mistake in created
 1fd83475da4c39cb2016e2b9e96301a1,application/vnd.ibm.afplinedata,2001-03-16,registration date in US MM-DD-YY format
