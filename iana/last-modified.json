@@ -1,5 +1,5 @@
 {
-  "https://www.iana.org/assignments/media-types/application.csv": "Fri, 11 Dec 2026 05:21:23 GMT",
+  "https://www.iana.org/assignments/media-types/application.csv": "Tue, 22 Dec 2026 22:41:26 GMT",
   "https://www.iana.org/assignments/media-types/application/1d-interleaved-parityfec": "Tue, 13 Oct 2026 20:06:58 GMT",
   "https://www.iana.org/assignments/media-types/application/3gpdash-qoe-report+xml": "Tue, 13 Oct 2026 20:06:57 GMT",
   "https://www.iana.org/assignments/media-types/application/3gpp-ims+xml": "Wed, 21 Oct 2026 03:11:26 GMT",
@@ -432,6 +432,7 @@
   "https://www.iana.org/assignments/media-types/application/route-apd+xml": "Tue, 13 Oct 2026 20:06:59 GMT",
   "https://www.iana.org/assignments/media-types/application/route-s-tsid+xml": "Tue, 13 Oct 2026 20:06:58 GMT",
   "https://www.iana.org/assignments/media-types/application/route-usd+xml": "Tue, 13 Oct 2026 20:06:58 GMT",
+  "https://www.iana.org/assignments/media-types/application/rpki-aspa": "Tue, 22 Dec 2026 22:41:29 GMT",
   "https://www.iana.org/assignments/media-types/application/rpki-ccr": "Tue, 13 Oct 2026 20:06:59 GMT",
   "https://www.iana.org/assignments/media-types/application/rpki-ccr+gzip": "Tue, 13 Oct 2026 20:06:55 GMT",
   "https://www.iana.org/assignments/media-types/application/rpki-checklist": "Tue, 13 Oct 2026 20:06:57 GMT",
