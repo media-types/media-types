@@ -53,6 +53,7 @@ ink inkml	InkML documents are most often identified with the extensions ".ink" o
 irm	irm (IBM Rights Management)
 istc isws	istc, isws: istc is the configuration file for isclient.exe and isws is the configuration file for isupdater.exe. Both are ASCII files like java property that contains configuration settings useful to execute isclient.exe and isupdater.exe respectively.
 ivs	Haptic file extensions used for IVS files: .ivs
+jos jos.json	.jos (primary), .jos.json (alternative)
 jp2 jpg2	jp2 and jpg2 are both declared at http://www.nist.gov/nics/; jp2 is preferred
 jpf jpx	jpf is declared at http://www.nist.gov/nics/. jpx is also an acceptable file extension, although it is not recommended for files on a desktop computer that are not directly associated with a MIME media type
 jpm jpgm	jpm and jpgm are both declared at http://www.nist.gov/nics/; jpm is preferred
