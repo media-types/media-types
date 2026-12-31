@@ -1,5 +1,5 @@
 {
-  "https://www.iana.org/assignments/media-types/application.csv": "Tue, 29 Dec 2026 23:46:28 GMT",
+  "https://www.iana.org/assignments/media-types/application.csv": "Wed, 30 Dec 2026 21:01:26 GMT",
   "https://www.iana.org/assignments/media-types/application/1d-interleaved-parityfec": "Tue, 13 Oct 2026 20:06:58 GMT",
   "https://www.iana.org/assignments/media-types/application/3gpdash-qoe-report+xml": "Tue, 13 Oct 2026 20:06:57 GMT",
   "https://www.iana.org/assignments/media-types/application/3gpp-ims+xml": "Wed, 21 Oct 2026 03:11:26 GMT",
@@ -381,6 +381,10 @@
   "https://www.iana.org/assignments/media-types/application/poc-settings+xml": "Tue, 13 Oct 2026 20:06:56 GMT",
   "https://www.iana.org/assignments/media-types/application/postscript": "Tue, 13 Oct 2026 20:06:56 GMT",
   "https://www.iana.org/assignments/media-types/application/ppsp-tracker+json": "Tue, 13 Oct 2026 20:06:56 GMT",
+  "https://www.iana.org/assignments/media-types/application/private-token-amortized-batch-request": "Wed, 30 Dec 2026 21:01:26 GMT",
+  "https://www.iana.org/assignments/media-types/application/private-token-amortized-batch-response": "Wed, 30 Dec 2026 21:01:26 GMT",
+  "https://www.iana.org/assignments/media-types/application/private-token-generic-batch-request": "Wed, 30 Dec 2026 21:01:26 GMT",
+  "https://www.iana.org/assignments/media-types/application/private-token-generic-batch-response": "Wed, 30 Dec 2026 21:01:26 GMT",
   "https://www.iana.org/assignments/media-types/application/private-token-issuer-directory": "Tue, 13 Oct 2026 20:06:56 GMT",
   "https://www.iana.org/assignments/media-types/application/private-token-request": "Tue, 13 Oct 2026 20:06:56 GMT",
   "https://www.iana.org/assignments/media-types/application/private-token-response": "Tue, 13 Oct 2026 20:06:57 GMT",
